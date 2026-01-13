@@ -1,0 +1,25 @@
+gedit
+search search.txt
+search count.txt
+echo World! >> file1.txt
+cat < file1.txt
+ls
+cd file
+cd files
+sort < lines.txt > lines_sorted.txt
+cat < lines_sorted.txt
+cat lines.txt | wc
+wc < lines.txt
+ls | grep ".txt" > out.txt; cat < in.txt | wc -l >> out.txt
+historu
+history
+history 5
+gedit
+y
+history 5
+gedit
+
+gedit
+gparted
+edit
+
